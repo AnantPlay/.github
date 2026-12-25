@@ -26,6 +26,16 @@
 Every version updates itself. The Mac and Windows apps are the same AnantPlay, running on
 [Mac.apk](https://github.com/kksimp/Mac.apk) and [Win.apk](https://github.com/israel2176/win.apk): no emulator.
 
+## Also here: JStar
+
+A light, unofficial JioHotstar app for Android TV, made for TVs with little memory. It works with the remote, plays no
+trailers in the background, and makes quiet voices easier to hear. You log in with your own account.
+On the TV, enter code **9222074** in the Downloader app.
+
+| Device | Download | Repository |
+|---|---|---|
+| Android TV and Google TV | [JStar.apk](https://github.com/AnantPlay/jstar/releases/latest/download/JStar.apk) | [jstar](https://github.com/AnantPlay/jstar) |
+
 ## Sources
 
 - [index](https://github.com/AnantPlay/index): the list of sources AnantPlay offers in *Settings, Sources*
