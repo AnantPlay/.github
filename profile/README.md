@@ -36,6 +36,17 @@ On the TV, enter code **9222074** in the Downloader app.
 |---|---|---|
 | Android TV and Google TV | [JStar.apk](https://github.com/AnantPlay/jstar/releases/latest/download/JStar.apk) | [jstar](https://github.com/AnantPlay/jstar) |
 
+## Also here: JioTVx
+
+A light, unofficial JioTV app for Android TV. Channels are sorted by category, with favourites, a language filter and a
+choice of audio language for each channel. You log in with your own Jio number, and the app updates itself.
+Based on [jiotvz_exo](https://github.com/developernextdoor/jiotvz_exo) and [JioTV Go](https://github.com/jiotv-go/jiotv_go).
+On the TV, enter code **3595871** in the Downloader app.
+
+| Device | Download | Repository |
+|---|---|---|
+| Android TV, Google TV, Fire TV | [JioTVx-TV.apk](https://github.com/AnantPlay/jtvx/releases/latest/download/JioTVx-TV.apk) | [jtvx](https://github.com/AnantPlay/jtvx) |
+
 ## Sources
 
 - [index](https://github.com/AnantPlay/index): the list of sources AnantPlay offers in *Settings, Sources*
